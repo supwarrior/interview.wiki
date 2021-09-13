@@ -7,7 +7,7 @@
 * 提供生产级特性
 * 无需生成代码或进行XML配置
 ### 2. springboot的四大核心
-* 自动配置 Auto Configru
+* 自动配置 Auto Configuration
 * 起步依赖 Starter Dependency
 * 命令行界面 Spring Boot CLI
 * Actuator
